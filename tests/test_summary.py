@@ -548,9 +548,12 @@ class BuildTest(unittest.TestCase):
             self.assertIn("warning:", run.stderr)
 
             html = render_html(out / "cv.json", c.dir / "html")
-            self.assertIn('<h2>Research Income <span class="summary" title='
-                          '"Converted to GBP at exchange rates of 1 June 2025.">'
-                          '(2 of 28; ≈ £7.0M, £6.8M as PI)*</span>', html)
+            # The heading also opens with its permalink anchor (#26).
+            self.assertRegex(html, r'<h2[^>]*>(?:<a class="permalink"[^>]*>'
+                             r'.*?</a>)?Research Income <span class="summary" '
+                             r'title="Converted to GBP at exchange rates of 1 '
+                             r'June 2025\.">\(2 of 28; ≈ £7\.0M, £6\.8M as '
+                             r'PI\)\*</span></h2>')
             pdf = out / "darribas-cv-money.pdf"
             # In the heading line, not the PDF bookmark: that is the title.
             self.assertEqual(pdf_bookmarks(pdf), ["Awards", "Research Income"])
