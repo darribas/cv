@@ -219,6 +219,7 @@
           "title": "Keynote speeches",
           "type": "talks",
           "entries": [
+            {"id": "keynote-speeches-2026-embeddings-satellites-more-gis", "date": "2026", "title": "Embeddings, satellites, and more: GIS things to be (cautiously) excited about in '26", "venue": "GIS Day 2026. Center for Geographic Analysis, Harvard University. November. Cambridge, MA (USA)", "note": "https://gis.harvard.edu/event/gis-day-2026"},
             {"id": "keynote-speeches-2026-understanding-cities-new-forms", "date": "2026", "title": "Understanding Cities with New Forms of Data", "venue": "SPACERAISE summer school, Grand Sasso Science Institute. L'Aquila (Italy)"},
             {"id": "keynote-speeches-2022-making-it-easy-regional", "date": "2022", "title": "Making it easy for Regional Scientists to consider (urban) form & function", "venue": "Spatial Economic Analysis Lecture. Regional Science Association International, British and Irish Section. July. Stirling (UK)"},
             {"id": "keynote-speeches-2021-papel-geografia-en-revolucion", "date": "2021", "title": "El papel de la Geografía en la revolución de datos: ejemplos desde la Ciencia de Datos Geográficos", "venue": "XXVII Congreso de la Asociación Española de Geografía. December. Tenerife (Spain)"},
