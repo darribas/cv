@@ -4358,5 +4358,58 @@
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356472"
       }
     ]
+  },
+  {
+    "id": "knaap2026tobler",
+    "type": "article-journal",
+    "title": "tobler: Spatial interpolation and areal analysis for Python",
+    "author": [
+      {
+        "family": "Knaap",
+        "given": "E"
+      },
+      {
+        "family": "Rey",
+        "given": "S. J"
+      },
+      {
+        "family": "Cortes",
+        "given": "R. X"
+      },
+      {
+        "family": "Fleischmann",
+        "given": "M"
+      },
+      {
+        "family": "Gaboardi",
+        "given": "J. D"
+      },
+      {
+        "family": "Arribas-Bel",
+        "given": "D"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "category": "journal-article",
+    "container-title": "Journal of Open Source Software",
+    "volume": "11(128), 11384",
+    "DOI": "10.21105/joss.11384",
+    "links": [
+      {
+        "type": "official",
+        "url": "https://joss.theoj.org/papers/10.21105/joss.11384"
+      },
+      {
+        "type": "code",
+        "url": "https://github.com/pysal/tobler",
+        "label": "Package repository"
+      }
+    ]
   }
 ]
